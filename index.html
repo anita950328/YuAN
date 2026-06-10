@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>作品集</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;900&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+<div id="splash-screen">
+  <div class="splash-rabbit">🐰</div>
+  <div class="splash-text">YuAn's Portfolio</div>
+  <div class="splash-dots">✦ ✧ ✦</div>
+</div>
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="#">YuAn's Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#alice-section">Illustration</a></li>
+        <li class="nav-item"><a class="nav-link" href="#storybook-section">Storybook</a></li>
+        <li class="nav-item"><a class="nav-link" href="#animation-section">Animation</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="about-section container">
+  <div class="about-card">
+    <img src="https://i.ibb.co/Fk69jJrW/19-20250514100833.png" alt="Profile Picture" class="profile-pic">
+    <h1 class="profile-name">林瑀安 LinYuAn</h1>
+    <p class="profile-dept">國立嘉義大學 數位學習設計與管理學系</p>
+    <p class="profile-desc">
+      這裡預留一段簡短的自我介紹。但我暫時想不到要寫甚麼。
+    </p>
+    <div class="skill-tags">
+      <span class="skill-tag">插畫</span>
+      <span class="skill-tag">繪本</span>
+      <span class="skill-tag">動畫</span>
+      <span class="skill-tag">剪輯</span>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="alice-section" class="portfolio-section">
+  <div class="container text-center">
+    <h2 class="section-title">愛麗絲夢遊仙境 插圖</h2>
+    <p class="section-subtitle">Alice in Wonderland</p>
+  </div>
+
+  <div class="hero-wrapper">
+    <div id="aliceCarousel" class="carousel slide carousel-fade custom-frame" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="hover">
+      <div class="carousel-indicators custom-indicators">
+        <button type="button" data-bs-target="#aliceCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#aliceCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#aliceCarousel" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active parallax-container">
+          <img src="https://i.ibb.co/sv7wdkzn/1-4.png" class="parallax-layer layer-4">
+          <img src="https://i.ibb.co/NnHBHnks/1-3.png" class="parallax-layer layer-3">
+          <img src="https://i.ibb.co/rqRsLgS/1-2.png" class="parallax-layer layer-2">
+          <img src="https://i.ibb.co/Gvm7Ks0z/1-1.png" class="parallax-layer layer-1">
+        </div>
+        <div class="carousel-item parallax-container">
+          <img src="https://i.ibb.co/yFmhK4c6/2-4.png" class="parallax-layer layer-4">
+          <img src="https://i.ibb.co/Ldrv7t7m/2-3.png" class="parallax-layer layer-3">
+          <img src="https://i.ibb.co/B2pPKYsX/2-2.png" class="parallax-layer layer-2">
+          <img src="https://i.ibb.co/Kc4J2MMN/2-1.png" class="parallax-layer layer-1">
+        </div>
+        <div class="carousel-item parallax-container">
+          <img src="https://i.ibb.co/fVcLmw7C/3-4.png" class="parallax-layer layer-4">
+          <img src="https://i.ibb.co/PX1gyCQ/3-3.png" class="parallax-layer layer-3">
+          <img src="https://i.ibb.co/9HrPgxWb/3-2.png" class="parallax-layer layer-2">
+          <img src="https://i.ibb.co/twbTVfnh/3-1.png" class="parallax-layer layer-1">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#aliceCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#aliceCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+    <div class="illustration-desc">
+      <p>這系列插圖以《愛麗絲夢遊仙境》為主題，透過前、中、後景的圖層拆分設計，結合前端網頁程式，呈現出猶如立體童話書般的 2.5D 視覺效果。</p>
+    </div>
+  </div>
+</section>
+
+<section id="fox-section" class="portfolio-section" style="padding-top: 20px;">
+  <div class="container text-center">
+    <h2 class="section-title">狡猾的狐狸與雞 插圖</h2>
+    <p class="section-subtitle">The Sly Fox and the Chicken</p>
+  </div>
+
+  <div class="hero-wrapper">
+    <div id="foxCarousel" class="carousel slide carousel-fade custom-frame" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="hover">
+      <div class="carousel-indicators custom-indicators">
+        <button type="button" data-bs-target="#foxCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#foxCarousel" data-bs-slide-to="1"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active parallax-container">
+          <img src="https://i.ibb.co/MDbF27m1/4-3.png" class="parallax-layer layer-3">
+          <img src="https://i.ibb.co/m5P2ZSLF/4-2.png" class="parallax-layer layer-2">
+          <img src="https://i.ibb.co/jZ612qx8/4-1.png" class="parallax-layer layer-1">
+        </div>
+        <div class="carousel-item parallax-container">
+          <img src="https://i.ibb.co/Dfv4hqfS/5-3-1.png" class="parallax-layer layer-3">
+          <img src="https://i.ibb.co/r2XQ5R5c/5-2.png" class="parallax-layer layer-2">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#foxCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#foxCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+    <div class="illustration-desc">
+      <p>運用溫暖童趣的畫風繪製的小故事。相同的網頁圖層技術應用在簡約的畫面中，呈現出截然不同的劇場感。</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="storybook-section" class="portfolio-section" style="padding-top: 20px;">
+  <div class="container text-center">
+    <h2 class="section-title">小白兔的烏雲 繪本</h2>
+    <p class="section-subtitle">The Little White Rabbit's Dark Cloud</p>
+  </div>
+
+  <div class="hero-wrapper">
+    <div id="storybookCarousel" class="carousel slide carousel-fade custom-frame" data-bs-ride="false">
+      <div class="carousel-indicators custom-indicators">
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="5"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="6"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="7"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="8"></button>
+        <button type="button" data-bs-target="#storybookCarousel" data-bs-slide-to="9"></button>
+      </div>
+
+      <div class="carousel-inner text-start">
+        
+        <div class="carousel-item active story-page">
+          <img src="https://i.ibb.co/Cp232Y3n/IMG-4393.png" class="w-100">
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/JFnsQrj4/IMG-4395.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="今天是個晴朗的好日子。"></div>
+            <div class="typewriter-line" data-text="小白兔穿上最喜歡的粉紅裙，"></div>
+            <div class="typewriter-line" data-text="蹦蹦跳跳地準備出門散步。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line" data-text="可是，才剛出門，"></div>
+            <div class="typewriter-line" data-text="最期待的冰淇淋掉到了地上。"></div>
+            <div class="typewriter-line" data-text="小白兔的頭頂上，"></div>
+            <div class="typewriter-line" data-text="噗通冒出一朵小烏雲。"></div>
+          </div>
+          <div class="story-sound sound-drop"><div class="typewriter-line" data-text="啪嗒！"></div></div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/fzmQgTB4/IMG-4399.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="沒關係，回家玩積木吧！"></div>
+            <div class="typewriter-line" data-text="她花了好久的時間，"></div>
+            <div class="typewriter-line" data-text="疊出一座超級雄偉的積木城堡。"></div>
+          </div>
+          <div class="story-text right-page-alt">
+            <div class="typewriter-line" data-text="突然，窗外颳起一陣大風，"></div>
+            <div class="typewriter-line" data-text="城堡全倒成了碎塊。"></div>
+            <div class="typewriter-line" data-text="小白兔氣得直跺腳，"></div>
+            <div class="typewriter-line" data-text="烏雲變大變深了。"></div>
+          </div>
+          <div class="story-sound sound-crash"><div class="typewriter-line" data-text="呼—— 嘩啦！"></div></div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/pB4YQy1j/IMG-4405.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="為了轉換心情，"></div>
+            <div class="typewriter-line" data-text="小白兔決定去公園散步。"></div>
+            <div class="typewriter-line" data-text="這次她走得非常小心，深怕再倒楣。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line" data-text="沒想到，一個不注意……"></div>
+            <div class="typewriter-line" data-text="她整個人跌進了泥巴坑裡。"></div>
+            <div class="typewriter-line" data-text="這下子，烏雲變成了黑壓壓的一大片。"></div>
+          </div>
+          <div class="story-sound sound-splash"><div class="typewriter-line" data-text="撲通！"></div></div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/MmFT2zQ/IMG-4407.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="冰淇淋沒了、城堡倒了、"></div>
+            <div class="typewriter-line" data-text="連最喜歡的衣服都髒兮兮的。"></div>
+            <div class="typewriter-line" data-text="所有的壞事情，全都擠在同一天。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line" data-text="小白兔覺得心裡悶悶的，"></div>
+            <div class="typewriter-line" data-text="巨大的黑烏雲裡閃爍著閃電，"></div>
+            <div class="typewriter-line" data-text="隨時都要爆炸了！"></div>
+          </div>
+          <div class="story-sound sound-thunder-1"><div class="typewriter-line" data-text="轟隆"></div></div>
+          <div class="story-sound sound-thunder-2"><div class="typewriter-line" data-text="轟隆"></div></div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/ynnvZvz9/IMG-4408.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="story-sound huge-cry"><div class="typewriter-line" data-text="「哇——！」"></div></div>
+            <div class="typewriter-line mt-4" data-text="今天真是太討厭了！"></div>
+            <div class="typewriter-line" data-text="小白兔再也忍不住，放聲大哭起來。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line sound-rain font-weight-bold" data-text="「嘩啦啦啦——」"></div>
+            <div class="typewriter-line" data-text="黑烏雲降下了滂沱大雨，"></div>
+            <div class="typewriter-line" data-text="打在小白兔身上，慢慢洗去了泥巴。"></div>
+          </div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/7xv85FgH/IMG-4409.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="哭了好久好久，雨漸漸停了。"></div>
+            <div class="typewriter-line" data-text="神奇的是，"></div>
+            <div class="typewriter-line" data-text="那朵沉甸甸的烏雲也慢慢散開了。"></div>
+          </div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/wNZs1ndD/IMG-4410.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="小白兔擦乾眼角的淚水，"></div>
+            <div class="typewriter-line" data-text="深深地吸了一口氣。"></div>
+            <div class="typewriter-line" data-text="大哭一場之後，胸口好像輕鬆多了。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line" data-text="她伸出手，接住最後一滴雨水。"></div>
+            <div class="typewriter-line" data-text="原來，心情不好時，"></div>
+            <div class="typewriter-line" data-text="就痛痛快快地讓它下一場雨吧！"></div>
+          </div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/YT34hZJL/IMG-4350.png" class="w-100">
+          <div class="story-text" style="top: 12%; left: 8%;">
+            <div class="typewriter-line" data-text="溫暖的陽光曬乾了絨毛。"></div>
+            <div class="typewriter-line" data-text="小白兔看著地面的水窪，"></div>
+            <div class="typewriter-line" data-text="發現頭頂上空空的，什麼也沒有了。"></div>
+          </div>
+          <div class="story-text" style="top: 75%; left: 68%;">
+            <div class="typewriter-line" data-text="她忍不住對著水裡的自己，"></div>
+            <div class="typewriter-line" data-text="露出了一個大大的微笑。"></div>
+          </div>
+        </div>
+        
+        <div class="carousel-item story-page">
+          <img src="https://i.ibb.co/V020jLmg/IMG-4412.png" class="w-100">
+          <div class="story-text left-page">
+            <div class="typewriter-line" data-text="沒關係，"></div>
+            <div class="typewriter-line" data-text="壞心情已經跟著藍色的雨水，"></div>
+            <div class="typewriter-line" data-text="一起悄悄地流走了。"></div>
+          </div>
+          <div class="story-text right-page">
+            <div class="typewriter-line" data-text="抬起頭，天空好藍、好乾淨。"></div>
+            <div class="typewriter-line" data-text="小白兔知道，"></div>
+            <div class="typewriter-line" data-text="明天，又是充滿希望的全新一天！"></div>
+          </div>
+        </div>
+        
+      </div>
+      
+      <button class="carousel-control-prev" type="button" data-bs-target="#storybookCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#storybookCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+    
+    <div class="illustration-desc">
+      <p>《小白兔的烏雲》是一本充滿溫暖與療癒的數位繪本。透過童趣的畫風與網頁的互動打字機特效，帶領讀者一起陪著小白兔學會和壞心情說再見。</p>
+    </div>
+  </div>
+</section>
+<hr>
+
+<section id="animation-section" class="portfolio-section" style="padding-top: 20px;">
+  <div class="container text-center">
+    <h2 class="section-title">短影音與迷因動畫</h2>
+    <p class="section-subtitle">Shorts & Meme Animation</p>
+  </div>
+
+  <div class="hero-wrapper">
+    <div class="custom-frame video-card p-4 mb-5 mx-auto" style="background-color: #FFFFFF; max-width: 600px;">
+      <h3 class="video-title text-center">Royale High Baking Trend</h3>
+      <p class="video-desc text-center">烘培迷因短片 / 1:1</p>
+      <video class="w-100 rounded-3 shadow-sm" controls loop preload="metadata" style="aspect-ratio: 1/1; object-fit: cover;">
+        <source src="https://file.vidhubfile.com/imgtok/post/8CQdd48/f_001.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="custom-frame video-card p-4 mb-5" style="background-color: #FFFFFF;">
+      <h3 class="video-title">Lavie Meme</h3>
+      <p class="video-desc">動畫短片與差分圖展示 / 16:9</p>
+      <video class="w-100 rounded-3 shadow-sm mb-4" controls loop preload="metadata" style="aspect-ratio: 16/9; background-color: #000;">
+        <source src="https://file.vidhubfile.com/imgtok/post/72o7YPQ/f_001.mp4" type="video/mp4">
+      </video>
+      <h5 class="video-title" style="font-size: 1.15rem;">✦ 動畫拆解差分圖</h5>
+      <div id="lavieCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="hover" data-bs-theme="dark">
+        <div class="carousel-inner rounded-3 shadow-sm border" style="background-color: #FDFBF7;">
+          <div class="carousel-item active"><img src="https://i.ibb.co/LzhCzgrS/1.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/QvffTVBC/2.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/RTgV861D/3.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/Y4pt9WNT/4.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/pCrM7QQ/5.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/mrt406BZ/6.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/pB3zR5zJ/8.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/60VCGk2w/9.png" class="d-block w-100"></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#lavieCarousel" data-bs-slide="prev" style="z-index: 10;"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#lavieCarousel" data-bs-slide="next" style="z-index: 10;"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </div>
+
+    <div class="custom-frame video-card p-4 mb-5" style="background-color: #FFFFFF;">
+      <h3 class="video-title">KING 手書</h3>
+      <p class="video-desc">為原創角色(OC)繪製的動畫手書 / 16:9</p>
+      <div class="w-100 rounded-3 shadow-sm mb-4 overflow-hidden" style="aspect-ratio: 16/9; background-color: #000;">
+        <iframe class="w-100 h-100" src="https://www.youtube.com/embed/i9TveV7USeY?si=m1XkxRkPmSSf2qnv" frameborder="0" allowfullscreen></iframe>
+      </div>
+      
+      <h5 class="video-title" style="font-size: 1.15rem;">✦ 動畫拆解差分圖</h5>
+      <div id="kingCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="hover" data-bs-theme="dark">
+        <div class="carousel-inner rounded-3 shadow-sm border" style="background-color: #FDFBF7;">
+          <div class="carousel-item active"><img src="https://i.ibb.co/xtD400D4/IMG-2746.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/0x6W7y5/IMG-2742.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/FqwbVNYw/IMG-2740.png" class="d-block w-100"></div>
+          <div class="carousel-item"><img src="https://i.ibb.co/JjtQjk8j/IMG-2744.png" class="d-block w-100"></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#kingCarousel" data-bs-slide="prev" style="z-index: 10;"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#kingCarousel" data-bs-slide="next" style="z-index: 10;"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </div>
+
+ <section id="frame-animation-section" class="portfolio-section" style="padding-top: 20px;">
+  <div class="container text-center">
+    <h2 class="section-title">手繪逐幀動畫</h2>
+    <p class="section-subtitle">Frame-by-Frame Animation</p>
+  </div>
+
+  <div class="hero-wrapper">
+    <div class="custom-frame video-card p-4 mb-5" style="background-color: #FFFFFF;">
+      <h3 class="video-title">手繪逐幀動畫 - 功夫 (Kung Fu)</h3>
+      <p class="video-desc">動作與打擊感設計 / 16:9</p>
+      <video class="w-100 rounded-3 shadow-sm mb-2" controls loop preload="metadata" style="aspect-ratio: 16/9; background-color: #000;">
+        <source src="https://file.vidhubfile.com/imgtok/post/vMcoL90/f_001.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="custom-frame video-card p-4 mb-5" style="background-color: #FFFFFF;">
+      <h3 class="video-title">手繪逐幀動畫 - 變身 (Transformation)</h3>
+      <p class="video-desc">角色情緒特寫 / 16:9</p>
+      <video class="w-100 rounded-3 shadow-sm mb-2" controls loop preload="metadata" style="aspect-ratio: 16/9; background-color: #000;">
+        <source src="https://file.vidhubfile.com/imgtok/post/xikLmkI/f_001.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section id="contact-section" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">聯絡我</h2>
+    <p class="section-subtitle">Contact</p>
+
+    <div class="contact-icons-wrapper">
+      <a href="https://www.instagram.com/yuananan0328?igsh=MWgxeTVjZHY5cmZkNw%3D%3D&utm_source=qr"
+         target="_blank" rel="noopener noreferrer"
+         class="contact-icon-link ig"
+         aria-label="Instagram @yuananan0328">
+        <div class="contact-icon-bg">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#FFDC80"/>
+                <stop offset="25%" style="stop-color:#FCAF45"/>
+                <stop offset="50%" style="stop-color:#F77737"/>
+                <stop offset="75%" style="stop-color:#C13584"/>
+                <stop offset="100%" style="stop-color:#833AB4"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="6" ry="6" fill="url(#ig-grad)"/>
+            <circle cx="12" cy="12" r="4.5" stroke="white" stroke-width="1.8" fill="none"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="white"/>
+          </svg>
+        </div>
+        <span>Instagram</span>
+      </a>
+
+      <a href="https://discord.gg/HwKYyBUA"
+         target="_blank" rel="noopener noreferrer"
+         class="contact-icon-link dc"
+         aria-label="Discord momomizijuang">
+        <div class="contact-icon-bg">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.032.055a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" fill="#5865F2"/>
+          </svg>
+        </div>
+        <span>Discord</span>
+      </a>
+
+      <a href="mailto:anita950328@gmail.com"
+         class="contact-icon-link gm"
+         aria-label="Email anita950328@gmail.com">
+        <div class="contact-icon-bg">
+          <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.364l-6.545-4.636v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.273l6.545-4.636 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/>
+          </svg>
+        </div>
+        <span>Email</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>✦by 林瑀安 YuAn ✦</p>
+  <p class="footer-sub">© 2026 All Rights Reserved</p>
+</footer>
+
+<button id="back-to-top" aria-label="回到頂部">🐰</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
